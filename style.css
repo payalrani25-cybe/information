@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+#head{
+    background-color: rgb(55, 55, 142); 
+    font-weight: 800; 
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    position: fixed;
+    left: 0;
+    right: 0;
+  font-size: 100%;
+  flex-wrap: wrap;
+
+}
+
+#head a{
+  margin-left:10px;
+  color: white;
+  border: 3px solid white;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+
+#home, #profile, #grade, #feedback, #courses, #contact{
+    height: 80vh;
+    width: 70vw;
+    margin: auto;
+    background-image: url("https://images.unsplash.com/photo-1533810019453-7351dbd31aee?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bG9va2luZyUyMG91dHxlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000");
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px 8px rgba(0,0,0,0.1);
+    margin-bottom:10px;
+  margin-top: 10px;
+  color: black;
+}
+
+#home{
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+ #head h2{
+    color: white;
+} 
+
+#home p {
+  font-size: 1.2rem;
+  padding: 30px;
+  margin-left: 80px;
+  max-width: 800px;
+}
+
+#profile{
+    object-fit: cover;
+}
+
+.center{
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    margin-top: 60px;
+}
+
+#about ul{
+   list-style-type: circle;
+    padding: 30px;
+}
+#about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    padding-top: 20px;
+    text-align: center;
+}
+
+.my-skill{
+    justify-items:center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+#courses h1{
+    padding-bottom: 40px;
+}
+.skill{
+    height: 80%;
+    width: 40%;
+    padding: 40px; 
+    border: 2px solid black;
+    box-shadow: 3px 3px 3px 8px rgba(0,0,0,0.1);
+}
+
+
+label{
+  display: block;
+  padding-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+ input, textarea {
+  padding: 10px; 
+  width: 90%;
+  margin-left: 10px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+#fom{
+    width: 60%;
+     display: flex;
+   justify-content: center;
+   background-color: pink;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 3px 3px 6px 4px rgb(205, 195, 195);
+}
+
+button {
+  display: block;
+   margin:auto;
+  background-color: gray;
+  color: black;
+  border: none;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: burlywood;
+  color: black;
+  border:none;
+}
+
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  box-shadow: 3px 3px 3px 8px rgba(0,0,0,0.1);
+}
+
+caption {
+  font-weight: bold;
+  margin: 10px 0px;
+}
+
+th, td {
+  border: 1px solid beige;
+  padding: 10px;
+  text-align: center;
+  border-color: black;
+}
+
+th {
+  background-color: lightpink;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: paleturquoise;
+}
+
+tr:hover {
+  background-color: sandybrown;
+}
+
+address{
+  padding: 20px 20px;
+  text-align: center;
+}
+
+#contact a {
+  color: blueviolet;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+
+footer {
+  background-color: rgb(55, 55, 142);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+
+
+}
+
+#img{
+ display: flex; 
+ justify-content: space-evenly;
+  margin-top: 30px;
+
+}
+
+.logo{
+     box-shadow: 3px 3px 3px 8px rgba(0,0,0,0.1); 
+     border-radius: 5%;
+     transition: 0.3s;
+}
+
+.logo:hover{
+    transform: scale(1.5);
+}
+
+
+@media(min-width:1024px) {
+  #profile{
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 700px) {
+  #head {
+    flex-direction: column;
+    align-items: center;  
+  }
+
+  nav {
+    margin-top: 10px;
+    flex-direction: column;
+    align-items: center;   
+  }
+
+  #head a {
+    display: inline-block;
+    margin: 5px 0;
+    text-align: center;
+    width: auto;           
+  }
+}
